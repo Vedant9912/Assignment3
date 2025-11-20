@@ -1,0 +1,11 @@
+Which data structure uses LIFO?|Queue|Stack|Tree|Graph|2
+Which data structure uses FIFO?|Queue|Stack|Tree|Graph|1
+Which data structure is used for BFS?|Stack|Queue|Linked List|Array|2
+Which data structure is used for recursion?|Queue|Stack|Array|Graph|2
+What is the worst case time complexity of Binary Search?|O(n)|O(log n)|O(n log n)|O(1)|1
+Which data structure is best for implementing priority queue?|Array|Stack|Heap|Linked List|3
+Which traversal method uses stack?|Preorder recursive|Postorder recursive|Inorder iterative|Level order|3
+Which data structure is used in Dijkstra's algorithm?|Queue|Stack|Graph|Heap|4
+Which operation is performed in a stack?|Enqueue|Dequeue|Push/Pop|Insert|3
+Which of the following is NOT a linear data structure?|Array|Linked List|Stack|Tree|4
+

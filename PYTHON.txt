@@ -1,0 +1,10 @@
+Which keyword defines a function in Python?|func|def|function|lambda|2
+What is the output of print(2**3)?|6|8|9|7|2
+Which is used to start a comment?|#|//|--|/*|1
+What is a correct file extension for Python files?|.py|.pyt|.pt|.python|1
+Which of these is immutable?|List|Set|Tuple|Dictionary|3
+Which method adds an item to a list?|append()|add()|insert()|push()|1
+Which keyword is used for conditional branching?|if|for|while|switch|1
+Which function is used to get input from user?|input()|scanf()|cin>>|read()|1
+Which operator is used for floor division?|/|//|%|**|2
+Which collection type is unordered and mutable?|List|Tuple|Set|String|3

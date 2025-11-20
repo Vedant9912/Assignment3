@@ -1,0 +1,11 @@
+Which of these is a DBMS?|Python|MySQL|HTML|CSS|2
+Which SQL command is used to remove data?|DELETE|INSERT|UPDATE|SELECT|1
+Which key uniquely identifies a record?|Primary Key|Foreign Key|Super Key|Candidate Key|1
+Which clause filters rows?|WHERE|FROM|SELECT|GROUP BY|1
+Which command creates a new table?|CREATE|ALTER|DROP|INSERT|1
+Which SQL statement is used to modify existing records?|UPDATE|INSERT|DELETE|SELECT|1
+Which of these is a type of join?|INNER|UPPER|LOWER|GROUP|1
+Which normal form eliminates partial dependency?|1NF|2NF|3NF|BCNF|2
+Which SQL keyword is used to sort the result?|ORDER BY|GROUP BY|HAVING|SELECT|1
+Which constraint ensures values are unique?|NOT NULL|UNIQUE|CHECK|FOREIGN KEY|2
+
